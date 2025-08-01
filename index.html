@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Morse Translator</title>
+
+    <!-- BS5 cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+
+<body class="font-monospace">
+
+    <div class="container mx-auto my-5 p-4 border border-3">
+
+        <h1 class="text-center m-4 border border-2 p-3">
+            <button id="morse-button" onclick="toggleMorse()" class="h1 btn-outline-danger btn btn-lg fs-1">Morse</button> Translator
+        </h1>
+
+        <div class="m-4 p-4 border border-2">
+            <h2>Your input 👇</h2>
+
+            <br>
+
+            <textarea id="user-input" placeholder="Type your desired text here..." cols="50" rows="4" class="fs-4 p-4 container"></textarea>
+
+            <div class="mx-auto text-center">
+                <br>
+
+                <button class="btn btn-lg btn-outline-danger" onclick="toMorse()">
+                    Convert to Morse
+                </button>
+
+                <br>
+            </div>
+        </div>
+
+        <p id="user-output" class="m-4 fs-4"></p>
+
+    </div>
+
+
+
+
+
+
+    <script src="morseCode.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+
+</html>
